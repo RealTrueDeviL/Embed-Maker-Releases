@@ -1,7 +1,7 @@
 # TrueDeviL's Embed Maker
 
 <p align="center">
-  <img src="assets/banner.png" width="700" alt="TrueDeviL's Embed Maker">
+  <img src="assets/Banner.png" width="700" alt="TrueDeviL's Embed Maker">
 </p>
 
 **Create. Preview. Publish.**
