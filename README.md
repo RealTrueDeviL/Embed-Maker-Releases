@@ -2,7 +2,7 @@
 
 **Create. Preview. Publish.**
 
-![TrueDeviL's Embed Maker](TrueDeviL’s Embed Maker Neon Banner.png)
+![TrueDeviL's Embed Maker](Banner.png)
 
 A free Windows desktop application for creating and publishing professional-looking Discord messages, embeds and announcements through webhooks.
 
