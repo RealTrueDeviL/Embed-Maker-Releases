@@ -1,25 +1,27 @@
-# TrueDeviL's Embed Maker
+# TrueDeviL's Embed Maker 1.0
 
-Download **Embed-Maker-Setup-1.0.0012.exe** from the Releases page and run it.
-The installer downloads and verifies the application package from this repository.
-The other release files are used by installation/updating; users do not need to extract them.
+Download **Embed-Maker-Setup-1.0.exe** from the Releases page and run it.
+The installer downloads and verifies the application automatically; the other release
+assets are for the updater and do not need to be extracted manually.
 
-Application files default to Program Files\Embed Maker. Custom chooses another location.
-Installation/update/removal request administrator access where needed. Normal use does not.
-Start and desktop shortcuts and a Windows Installed apps uninstall entry are provided.
-Uninstall preserves user-created data.
+This corrected installer requires no monthly renewal. Each update check uses the official
+GitHub latest stable release and verifies the signed release manifest, exact asset hashes,
+release identity and rollback sequence. There is no calendar expiry on the current manifest.
 
-Your posts, templates, webhook connections and settings are stored separately in
-%LOCALAPPDATA%\Embed Maker\Public. New installations start with blank editors and
-no saved webhooks, posts, templates or personal settings. DEV data is not imported.
+If you installed the first public build, run this installer once to replace its original
+updater. Your existing posts, templates, webhooks and settings are preserved.
 
-Includes Classic Discord embeds and Components V2, saved webhook aliases with individual
-poster names/avatars, publication histories, templates, image attachments and previews.
-No Discord Developer Application is required. Add your own webhook to begin.
+Application files default to Program Files\Embed Maker; Custom allows another location.
+Maintenance requests elevation when necessary; normal use does not. User data is separate
+in %LOCALAPPDATA%\Embed Maker\Public and remains after uninstall. New installations
+start with blank editors and no saved posts, templates, webhooks or personal settings.
 
-The setup EXE is not Authenticode-signed, so Windows may identify its publisher as unknown.
-Downloaded packages are checked using the application's signed release manifest and SHA-256.
-Third-party licence notices are included in the application package.
+The public version is 1.0. Full internal build identifiers are retained only where needed
+for update ordering, diagnostics and recovery; DEV displays its full development version.
 
-Copyright © 2026 Richard Smith. All rights reserved.
+channel.json is a one-time legacy compatibility asset. The current updater uses release.json,
+whose verification does not require recurring expiry-date renewal.
+
+The setup EXE is not Authenticode-signed; Windows may show an unknown-publisher warning.
+Third-party licence notices are included. Copyright © 2026 Richard Smith. All rights reserved.
 Not affiliated with or endorsed by Discord Inc.
