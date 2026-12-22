@@ -1,5 +1,9 @@
 # TrueDeviL's Embed Maker
 
+<p align="center">
+  <img src="assets/banner.png" width="700" alt="TrueDeviL's Embed Maker">
+</p>
+
 **Create. Preview. Publish.**
 
 A free Windows desktop application for creating and publishing professional-looking Discord messages, embeds and announcements through webhooks.
@@ -16,22 +20,42 @@ Developed by **DeviliciouS Software**.
 
 Embed Maker is designed for Discord community owners, moderators and content creators who want to create reusable, visually organised messages without having to write JSON by hand.
 
-From a simple announcement to a more elaborate message containing formatted text, images, multiple sections and links, Embed Maker lets you build your message, preview it and send it to your chosen Discord channel.
+Whether you're creating a simple Discord message, a traditional embed or an advanced Components V2 announcement, Embed Maker lets you build your message, preview it and publish it to your chosen Discord channel.
 
 ## Features
 
 - **Normal Posts** — Create traditional Discord messages using Markdown formatting, images and attachments, with the option to convert them into Components V2 messages.
-- **Classic embeds** — Create customised Discord embeds with titles, descriptions, accent colours, fields, thumbnails, images, author details and footers, with the option to convert them into Components V2 messages.
-- **Components V2 editor** — Build advanced Discord messages using containers, accent colours, formatted text, sections, accessories, separators, media galleries and interactive link buttons.
-- **Flexible layout controls** — Add, duplicate, remove and reorder components to arrange messages the way you want.
-- **Message preview** — Review the layout and content before publishing.
-- **Image management** — Add images with drag and drop and manage them within the editor.
-- **Import and export** — Work with JSON and supported Message.style message formats.
-- **Reusable drafts and templates** — Save named posts for later editing and reuse.
-- **Post history** — Keep track of previously saved or published content.
-- **Multiple webhook destinations** — Save webhook aliases and choose the intended Discord channel when publishing.
-- **Publishing confirmation** — Review and approve a send before the application publishes it.
-- **Integrated installer and updater** — Install and maintain the application using the official GitHub releases.
+- **Classic Embeds** — Create customised Discord embeds with titles, descriptions, accent colours, fields, thumbnails, images, author details and footers, with the option to convert them into Components V2 messages.
+- **Components V2 Editor** — Build advanced Discord messages using containers, accent colours, formatted text, sections, accessories, separators, media galleries and interactive link buttons.
+- **Flexible Layout Controls** — Add, duplicate, remove and reorder components to arrange messages the way you want.
+- **Message Preview** — Review the layout and content before publishing.
+- **Image Management** — Add images with drag and drop and manage them within the editor.
+- **Import and Export** — Work with JSON and supported Message.style message formats.
+- **Reusable Drafts and Templates** — Save named posts for later editing and reuse.
+- **Post History** — Keep track of previously saved or published content.
+- **Multiple Webhook Destinations** — Save webhook aliases and choose the intended Discord channel when publishing.
+- **Publishing Confirmation** — Review and approve a send before the application publishes it.
+- **Integrated Installer and Updater** — Install and maintain the application using the official GitHub releases.
+
+## Three ways to create your Discord messages
+
+### Normal Posts
+
+Create everyday Discord messages without the complexity of building an embed. Ideal for quick announcements, updates and general community messages.
+
+![Normal Post Editor](assets/normal-editor.png)
+
+### Classic Embeds
+
+Create traditional Discord embeds with custom colours, titles, descriptions, images, fields and footers.
+
+![Classic Embed Editor](assets/embed-editor.png)
+
+### Components V2
+
+Take your Discord messages further with advanced layouts, multiple containers, formatted sections, media galleries, separators and link buttons.
+
+![Components V2 Editor](assets/components-v2-editor.png)
 
 ## What can I use it for?
 
@@ -41,11 +65,7 @@ From a simple announcement to a more elaborate message containing formatted text
 - Stream and video announcements
 - Product releases and changelogs
 - Frequently used messages and templates
-
-<!-- Add a Screenshots section here after uploading current, approved screenshots.
-     Recommended: main editor with preview, a Components V2 example, and the
-     installer. Use relative image links and ensure no private webhook URLs,
-     tokens, server details or personal information are visible. -->
+- General Discord messages and updates
 
 ## Download and install
 
@@ -55,7 +75,7 @@ Embed Maker is available for **64-bit Windows**.
 2. Under **Assets**, download the setup executable (for version 1.0, `Embed-Maker-Setup-1.0.exe`).
 3. Run the installer and follow the installation options.
 
-The installer downloads and verifies the application automatically. You do not need to download or extract the ZIP archive or updater metadata manually.
+The installer downloads and verifies the application automatically. You do not need to download or extract the ZIP archive, source code archives or updater metadata manually.
 
 The default installation location is `C:\Program Files\Embed Maker` on a typical Windows installation. Choose **Custom** if you prefer another location.
 
@@ -65,14 +85,28 @@ Installation, updates and uninstallation may require administrator permission. N
 
 ## Getting started
 
-1. Create a webhook for your intended Discord channel using Discord's webhook settings. You will need the appropriate permissions on that server.
-2. Add the webhook to Embed Maker and give it a recognisable name.
-3. Create a classic embed or a Components V2 message.
-4. Add your content and review the preview.
-5. Save your message if you want to reuse it later.
-6. Select the intended webhook destination, review the message and confirm publication.
+### Setting up a Discord webhook
 
-Keep your webhook URL private. Anyone with access to it may be able to post through that webhook.
+1. Open Discord and navigate to your chosen server.
+2. Open **Server Settings → Integrations → Webhooks**.
+3. Create a new webhook and select the channel where you want your messages to appear.
+4. Copy the webhook URL.
+5. Open Embed Maker and add the webhook, giving it a recognisable name.
+
+You will need the appropriate Discord server permissions to create a webhook.
+
+### Creating your first message
+
+1. Choose your preferred editor: **Normal**, **Embed** or **Component V2**.
+2. Add your message content, formatting and any images you wish to include.
+3. Review your message using the preview.
+4. Save your message if you want to reuse it later.
+5. Select the intended webhook destination.
+6. Review your message and confirm publication.
+
+Messages are published using the selected Discord webhook rather than your personal Discord account.
+
+> **Important:** Keep your webhook URL private. Anyone with access to it may be able to post through that webhook.
 
 ## Updates
 
