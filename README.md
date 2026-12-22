@@ -1,5 +1,8 @@
 # TrueDeviL's Embed Maker 1.0
 
+Developed by **DeviliciouS Software**.
+
+
 Download **Embed-Maker-Setup-1.0.exe** from the Releases page and run it.
 The installer downloads and verifies the application automatically; the other release
 assets are for the updater and do not need to be extracted manually.
