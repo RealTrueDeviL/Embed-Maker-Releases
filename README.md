@@ -2,6 +2,8 @@
 
 **Create. Preview. Publish.**
 
+![TrueDeviL's Embed Maker](banner.png)
+
 A free Windows desktop application for creating and publishing professional-looking Discord messages, embeds and announcements through webhooks.
 
 Developed by **DeviliciouS Software**.
