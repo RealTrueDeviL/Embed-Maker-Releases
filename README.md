@@ -12,6 +12,8 @@ Developed by **DeviliciouS Software**.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-7955d9?style=for-the-badge)](https://github.com/RealTrueDeviL/Embed-Maker-Releases/releases/latest)
 
+[📖 User Guide](USER_GUIDE.md)
+
 [Latest release](https://github.com/RealTrueDeviL/Embed-Maker-Releases/releases/latest) · [Release history](https://github.com/RealTrueDeviL/Embed-Maker-Releases/releases) · [Report an issue or suggest a feature](https://github.com/RealTrueDeviL/Embed-Maker-Releases/issues)
 
 ---
